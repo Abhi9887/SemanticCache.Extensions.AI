@@ -27,6 +27,8 @@ await client.GetResponseAsync("What is the refund policy?");   // calls the mode
 await client.GetResponseAsync("Tell me the refund policy");     // served from cache
 ```
 
+Runnable demo (no API key needed, fake model and embeddings): `dotnet run --project samples/SemanticCacheDemo`
+
 With dependency injection, register an `IEmbeddingGenerator<string, Embedding<float>>` (and optionally an `ISemanticCacheStore`), then call `.UseSemanticCache()` with no arguments.
 
 ## What is matched

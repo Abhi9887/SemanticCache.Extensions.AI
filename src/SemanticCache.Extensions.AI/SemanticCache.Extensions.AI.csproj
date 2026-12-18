@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
@@ -6,8 +6,11 @@
     <Nullable>enable</Nullable>
 
     <PackageId>SemanticCache.Extensions.AI</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Authors>Abhishek</Authors>
+    <RepositoryUrl>https://github.com/Abhi9887/SemanticCache.Extensions.AI</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageProjectUrl>https://github.com/Abhi9887/SemanticCache.Extensions.AI</PackageProjectUrl>
     <Description>Semantic response cache for Microsoft.Extensions.AI IChatClient. Returns a cached answer when a new prompt is similar enough (embedding cosine similarity) to one already answered.</Description>
     <PackageTags>ai;llm;cache;semantic-cache;embeddings;IChatClient;Microsoft.Extensions.AI</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>

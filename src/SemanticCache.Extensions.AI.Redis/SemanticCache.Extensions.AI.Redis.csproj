@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
@@ -6,8 +6,11 @@
     <Nullable>enable</Nullable>
 
     <PackageId>SemanticCache.Extensions.AI.Redis</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Authors>Abhishek</Authors>
+    <RepositoryUrl>https://github.com/Abhi9887/SemanticCache.Extensions.AI</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageProjectUrl>https://github.com/Abhi9887/SemanticCache.Extensions.AI</PackageProjectUrl>
     <Description>Redis store for SemanticCache.Extensions.AI. Uses Redis vector search (KNN, cosine) so the cache is shared across servers and survives restarts. Needs Redis 8+ or Redis Stack.</Description>
     <PackageTags>ai;llm;cache;semantic-cache;embeddings;redis;vector-search;IChatClient</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>

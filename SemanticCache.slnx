@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SemanticCache.Extensions.AI.Redis/SemanticCache.Extensions.AI.Redis.csproj" />
+    <Project Path="src/SemanticCache.Extensions.AI/SemanticCache.Extensions.AI.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SemanticCache.Extensions.AI.Tests/SemanticCache.Extensions.AI.Tests.csproj" />
+  </Folder>
+</Solution>
